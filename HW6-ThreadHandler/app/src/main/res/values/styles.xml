@@ -1,0 +1,29 @@
+<resources>
+  <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:fontFamily">sans</item>
+    <item name="android:colorAccent">#6750A4</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:statusBarColor">#6750A4</item>
+    <item name="android:navigationBarColor">#211B2A</item>
+    <item name="android:windowBackground">#FFFBFE</item>
+  </style>
+  <style name="TabLabel">
+    <item name="android:layout_width">0dp</item>
+    <item name="android:layout_height">52dp</item>
+    <item name="android:layout_weight">1</item>
+    <item name="android:gravity">center</item>
+    <item name="android:textColor">#575260</item>
+    <item name="android:textSize">15sp</item>
+    <item name="android:background">?android:attr/selectableItemBackground</item>
+    <item name="android:clickable">true</item>
+    <item name="android:focusable">true</item>
+  </style>
+  <style name="PrimaryButton">
+    <item name="android:layout_width">match_parent</item>
+    <item name="android:layout_height">52dp</item>
+    <item name="android:layout_marginTop">12dp</item>
+    <item name="android:backgroundTint">#6750A4</item>
+    <item name="android:textColor">#FFFFFF</item>
+    <item name="android:textAllCaps">false</item>
+  </style>
+</resources>

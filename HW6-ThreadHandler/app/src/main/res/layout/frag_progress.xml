@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center" android:padding="24dp">
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+      android:text="PROGRESS" android:textColor="#6750A4" android:textStyle="bold" android:letterSpacing="0.12" android:textSize="14sp"/>
+  <com.example.hw6.CircleProgressView android:id="@+id/progressCircle"
+      android:layout_width="220dp" android:layout_height="220dp" android:layout_marginTop="22dp" android:layout_gravity="center"/>
+  <TextView android:id="@+id/progressStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:layout_marginTop="24dp" android:gravity="center" android:textColor="#211B2A" android:textSize="20sp" android:textStyle="bold"/>
+  <TextView android:id="@+id/audioStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:layout_marginTop="12dp" android:gravity="center" android:textColor="#6B6175" android:textSize="14sp"/>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center" android:padding="24dp">
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+      android:text="RESULT" android:textColor="#6750A4" android:textSize="14sp" android:textStyle="bold" android:letterSpacing="0.12"/>
+  <TextView android:id="@+id/resultMark" android:layout_width="wrap_content" android:layout_height="wrap_content"
+      android:layout_marginTop="20dp" android:textColor="#6750A4" android:textSize="64sp"/>
+  <TextView android:id="@+id/resultStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:layout_marginTop="12dp" android:textColor="#211B2A" android:textSize="24sp" android:textStyle="bold" android:gravity="center"/>
+  <TextView android:id="@+id/resultDetail" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:layout_marginTop="10dp" android:textColor="#6B6175" android:textSize="16sp" android:gravity="center"/>
+</LinearLayout>

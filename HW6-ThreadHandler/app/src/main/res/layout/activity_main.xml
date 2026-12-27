@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFFBFE">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="horizontal" android:background="#F7F2FA">
+    <TextView android:id="@+id/tabStart" style="@style/TabLabel" android:text="Start"/>
+    <TextView android:id="@+id/tabProgress" style="@style/TabLabel" android:text="Progress"/>
+    <TextView android:id="@+id/tabResult" style="@style/TabLabel" android:text="Result"/>
+  </LinearLayout>
+  <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#DED6E3"/>
+  <androidx.viewpager2.widget.ViewPager2 android:id="@+id/pager"
+      android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>

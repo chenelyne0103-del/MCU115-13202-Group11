@@ -1,0 +1,19 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:gravity="center" android:padding="24dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="背景工作" android:textColor="#211B2A" android:textSize="28sp" android:textStyle="bold"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="ThreadHandler · ViewPager2" android:textColor="#6B6175" android:textSize="14sp"/>
+    <Button android:id="@+id/btnStart" style="@style/PrimaryButton" android:text="Start"/>
+    <Button android:id="@+id/btnCancel" style="@style/PrimaryButton" android:text="Cancel"/>
+    <Button android:id="@+id/btnMusic" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:text="選擇背景音樂" android:textColor="#6750A4" android:textAllCaps="false"/>
+    <TextView android:id="@+id/musicLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="14sp" android:textColor="#6B6175" android:gravity="center" android:padding="8dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="選擇手機中可使用的音檔，背景工作開始時會自動循環播放。"
+        android:gravity="center" android:textColor="#6B6175" android:textSize="13sp"/>
+  </LinearLayout>
+</ScrollView>
